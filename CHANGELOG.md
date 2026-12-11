@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.5.4](https://github.com/mgd43b/codeindex-sync/compare/v0.5.3...v0.5.4) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** bump @hono/node-server from 2.1.1 to 2.1.6 ([#68](https://github.com/mgd43b/codeindex-sync/issues/68)) ([e9f810f](https://github.com/mgd43b/codeindex-sync/commit/e9f810fdefad9380727aa6c1c96dd4b757427ff2))
+* **deps:** bump commander ([#72](https://github.com/mgd43b/codeindex-sync/issues/72)) ([f04120e](https://github.com/mgd43b/codeindex-sync/commit/f04120e875f1b63db2ee40d0aff191f87c5d201a))
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([#76](https://github.com/mgd43b/codeindex-sync/issues/76)) ([6085a20](https://github.com/mgd43b/codeindex-sync/commit/6085a20c0351b294ea3ee32514ea68cc12329488))
+* **deps:** bump hono from 4.13.13 to 4.13.18 ([#74](https://github.com/mgd43b/codeindex-sync/issues/74)) ([89e54bf](https://github.com/mgd43b/codeindex-sync/commit/89e54bf498e051a4d8335a8ddf59e2a29f771515))
+* **deps:** bump zod from 4.4.3 to 4.6.7 ([#69](https://github.com/mgd43b/codeindex-sync/issues/69)) ([b6dfe67](https://github.com/mgd43b/codeindex-sync/commit/b6dfe67507bf5a7210ea9a602f0464550f9cea33))
+
 ## [0.5.3](https://github.com/mgd43b/codeindex-sync/compare/v0.5.2...v0.5.3) (2026-11-02)
 
 
