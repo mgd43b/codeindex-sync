@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.5](https://github.com/mgd43b/codeindex-sync/compare/v0.5.4...v0.5.5) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** bump commander ([#79](https://github.com/mgd43b/codeindex-sync/issues/79)) ([edb4eb2](https://github.com/mgd43b/codeindex-sync/commit/edb4eb23cb4e9681cabf4d3a1fd9b5f17bfbb6b6))
+
 ## [0.5.4](https://github.com/mgd43b/codeindex-sync/compare/v0.5.3...v0.5.4) (2026-12-11)
 
 
